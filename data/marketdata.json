@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T03:50:00Z",
+  "generated_at_utc": "2026-12-28T12:33:31Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -9,15 +9,11 @@
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 48585.410156,
-      "close_d1": 49297.644531,
-      "change_pts": -712.234375,
-      "change_pct": -0.01444764,
+      "price": 48183.800781,
+      "close_d1": 49236.988281,
+      "change_pts": -1053.1875,
+      "change_pct": -0.02139017,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 44984.320312
-        },
         {
           "date": "2026-12-22",
           "close": 47983.519531
@@ -39,28 +35,28 @@
           "close": 49297.644531
         },
         {
+          "date": "2026-12-27",
+          "close": 49236.988281
+        },
+        {
           "date": "2026-12-28",
-          "close": 48585.410156
+          "close": 48183.800781
         }
       ],
-      "vol_annual": 0.41000163,
-      "vol_semiannual": 0.46277432,
-      "vol_quarterly": 0.58346937,
-      "vol_monthly": 0.53369331,
-      "vol_weekly": 0.43414347
+      "vol_annual": 0.40966746,
+      "vol_semiannual": 0.46242021,
+      "vol_quarterly": 0.58391541,
+      "vol_monthly": 0.5324528,
+      "vol_weekly": 0.41441981
     },
     {
       "symbol": "ETH-USD",
       "name": "Ethereum",
-      "price": 1563.959961,
-      "close_d1": 1578.080566,
-      "change_pts": -14.120605,
-      "change_pct": -0.00894796,
+      "price": 1531.530029,
+      "close_d1": 1577.552612,
+      "change_pts": -46.022583,
+      "change_pct": -0.02917341,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 1485.67395
-        },
         {
           "date": "2026-12-22",
           "close": 1545.010254
@@ -82,28 +78,28 @@
           "close": 1578.080566
         },
         {
+          "date": "2026-12-27",
+          "close": 1577.552612
+        },
+        {
           "date": "2026-12-28",
-          "close": 1563.959961
+          "close": 1531.530029
         }
       ],
-      "vol_annual": 0.51237569,
-      "vol_semiannual": 0.4749703,
-      "vol_quarterly": 0.58346204,
-      "vol_monthly": 0.49722994,
-      "vol_weekly": 0.2666506
+      "vol_annual": 0.51218339,
+      "vol_semiannual": 0.47609967,
+      "vol_quarterly": 0.58538954,
+      "vol_monthly": 0.50901334,
+      "vol_weekly": 0.33337205
     },
     {
       "symbol": "BNB-USD",
       "name": "BNB Chain",
-      "price": 461.0,
-      "close_d1": 466.578003,
-      "change_pts": -5.578003,
-      "change_pct": -0.01195513,
+      "price": 455.119995,
+      "close_d1": 464.07959,
+      "change_pts": -8.959595,
+      "change_pct": -0.01930616,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 441.201538
-        },
         {
           "date": "2026-12-22",
           "close": 461.249481
@@ -125,71 +121,42 @@
           "close": 466.578003
         },
         {
+          "date": "2026-12-27",
+          "close": 464.07959
+        },
+        {
           "date": "2026-12-28",
-          "close": 461.0
+          "close": 455.119995
         }
       ],
-      "vol_annual": 0.40611817,
-      "vol_semiannual": 0.465642,
-      "vol_quarterly": 0.57859724,
-      "vol_monthly": 0.3306703,
-      "vol_weekly": 0.24889867
+      "vol_annual": 0.4057839,
+      "vol_semiannual": 0.46597352,
+      "vol_quarterly": 0.578485,
+      "vol_monthly": 0.32957938,
+      "vol_weekly": 0.24575521
     },
     {
       "symbol": "SOL-USD",
       "name": "Solana",
-      "price": 59.41,
-      "close_d1": 59.928486,
-      "change_pts": -0.518486,
-      "change_pct": -0.00865175,
-      "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 58.006687
-        },
-        {
-          "date": "2026-12-22",
-          "close": 60.407288
-        },
-        {
-          "date": "2026-12-23",
-          "close": 59.145077
-        },
-        {
-          "date": "2026-12-24",
-          "close": 61.257629
-        },
-        {
-          "date": "2026-12-25",
-          "close": 61.361271
-        },
-        {
-          "date": "2026-12-26",
-          "close": 59.928486
-        },
-        {
-          "date": "2026-12-28",
-          "close": 59.41
-        }
-      ],
-      "vol_annual": 0.52990773,
-      "vol_semiannual": 0.5536669,
-      "vol_quarterly": 0.61682239,
-      "vol_monthly": 0.48823329,
-      "vol_weekly": 0.377227
+      "price": null,
+      "close_d1": null,
+      "change_pts": null,
+      "change_pct": null,
+      "daily_7d": [],
+      "vol_annual": null,
+      "vol_semiannual": null,
+      "vol_quarterly": null,
+      "vol_monthly": null,
+      "vol_weekly": null
     },
     {
       "symbol": "AVAX-USD",
       "name": "Avalanche",
-      "price": 5.654,
-      "close_d1": 5.753523,
-      "change_pts": -0.099523,
-      "change_pct": -0.01729776,
+      "price": 5.564,
+      "close_d1": 5.702458,
+      "change_pts": -0.138458,
+      "change_pct": -0.02428037,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 5.73032
-        },
         {
           "date": "2026-12-22",
           "close": 5.819484
@@ -211,28 +178,28 @@
           "close": 5.753523
         },
         {
+          "date": "2026-12-27",
+          "close": 5.702458
+        },
+        {
           "date": "2026-12-28",
-          "close": 5.654
+          "close": 5.564
         }
       ],
-      "vol_annual": 0.59568433,
-      "vol_semiannual": 0.67207601,
-      "vol_quarterly": 0.61618305,
-      "vol_monthly": 0.38633761,
-      "vol_weekly": 0.32516093
+      "vol_annual": 0.59510116,
+      "vol_semiannual": 0.67246991,
+      "vol_quarterly": 0.61634605,
+      "vol_monthly": 0.38787241,
+      "vol_weekly": 0.33144113
     },
     {
       "symbol": "TRX-USD",
       "name": "Tron",
-      "price": 0.285809,
-      "close_d1": 0.285752,
-      "change_pts": 5.7e-05,
-      "change_pct": 0.00019952,
+      "price": 0.283686,
+      "close_d1": 0.286346,
+      "change_pts": -0.00266,
+      "change_pct": -0.00929063,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.277638
-        },
         {
           "date": "2026-12-22",
           "close": 0.282993
@@ -254,28 +221,28 @@
           "close": 0.285752
         },
         {
+          "date": "2026-12-27",
+          "close": 0.286346
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.285809
+          "close": 0.283686
         }
       ],
-      "vol_annual": 0.21377082,
-      "vol_semiannual": 0.25779112,
-      "vol_quarterly": 0.34073946,
-      "vol_monthly": 0.13930896,
-      "vol_weekly": 0.05295244
+      "vol_annual": 0.21363955,
+      "vol_semiannual": 0.25800942,
+      "vol_quarterly": 0.34110469,
+      "vol_monthly": 0.14554286,
+      "vol_weekly": 0.09361129
     },
     {
       "symbol": "ADA-USD",
       "name": "Cardano",
-      "price": 0.12348,
-      "close_d1": 0.12695,
-      "change_pts": -0.00347,
-      "change_pct": -0.02733357,
+      "price": 0.12292,
+      "close_d1": 0.123761,
+      "change_pts": -0.000841,
+      "change_pct": -0.00679535,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.126089
-        },
         {
           "date": "2026-12-22",
           "close": 0.130212
@@ -297,28 +264,28 @@
           "close": 0.12695
         },
         {
+          "date": "2026-12-27",
+          "close": 0.123761
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.12348
+          "close": 0.12292
         }
       ],
-      "vol_annual": 0.62027407,
-      "vol_semiannual": 0.6052969,
-      "vol_quarterly": 0.60322088,
-      "vol_monthly": 0.46598355,
-      "vol_weekly": 0.39212587
+      "vol_annual": 0.61944683,
+      "vol_semiannual": 0.60442382,
+      "vol_quarterly": 0.60167558,
+      "vol_monthly": 0.46448548,
+      "vol_weekly": 0.37053492
     },
     {
       "symbol": "DOT-USD",
       "name": "Polkadot",
-      "price": 0.5298,
-      "close_d1": 0.540823,
-      "change_pts": -0.011023,
-      "change_pct": -0.02038187,
+      "price": 0.517,
+      "close_d1": 0.53007,
+      "change_pts": -0.01307,
+      "change_pct": -0.0246571,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.55099
-        },
         {
           "date": "2026-12-22",
           "close": 0.559261
@@ -340,28 +307,28 @@
           "close": 0.540823
         },
         {
+          "date": "2026-12-27",
+          "close": 0.53007
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.5298
+          "close": 0.517
         }
       ],
-      "vol_annual": 0.66825859,
-      "vol_semiannual": 0.74319602,
-      "vol_quarterly": 0.7158702,
-      "vol_monthly": 0.42997701,
-      "vol_weekly": 0.26967364
+      "vol_annual": 0.66762385,
+      "vol_semiannual": 0.74260875,
+      "vol_quarterly": 0.71629783,
+      "vol_monthly": 0.43700597,
+      "vol_weekly": 0.26578291
     },
     {
       "symbol": "ARB11841-USD",
       "name": "Arbitrum",
-      "price": 0.09939,
-      "close_d1": 0.105367,
-      "change_pts": -0.005977,
-      "change_pct": -0.05672552,
+      "price": 0.09605,
+      "close_d1": 0.101061,
+      "change_pts": -0.005011,
+      "change_pct": -0.04958391,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.10367
-        },
         {
           "date": "2026-12-22",
           "close": 0.108077
@@ -383,28 +350,28 @@
           "close": 0.105367
         },
         {
+          "date": "2026-12-27",
+          "close": 0.101061
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.09939
+          "close": 0.09605
         }
       ],
-      "vol_annual": 0.78005322,
-      "vol_semiannual": 1.03420122,
-      "vol_quarterly": 0.69334865,
-      "vol_monthly": 0.52745091,
-      "vol_weekly": 0.42504511
+      "vol_annual": 0.77939115,
+      "vol_semiannual": 1.03288863,
+      "vol_quarterly": 0.69436958,
+      "vol_monthly": 0.52100876,
+      "vol_weekly": 0.41001765
     },
     {
       "symbol": "OP-USD",
       "name": "Optimism",
-      "price": 0.06129,
-      "close_d1": 0.063677,
-      "change_pts": -0.002387,
-      "change_pct": -0.03748604,
+      "price": 0.05959,
+      "close_d1": 0.062241,
+      "change_pts": -0.002651,
+      "change_pct": -0.04259248,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.058462
-        },
         {
           "date": "2026-12-22",
           "close": 0.06447
@@ -426,28 +393,28 @@
           "close": 0.063677
         },
         {
+          "date": "2026-12-27",
+          "close": 0.062241
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.06129
+          "close": 0.05959
         }
       ],
-      "vol_annual": 0.770512,
-      "vol_semiannual": 0.89184472,
-      "vol_quarterly": 0.77989738,
-      "vol_monthly": 0.54200411,
-      "vol_weekly": 0.32914259
+      "vol_annual": 0.76984685,
+      "vol_semiannual": 0.8910339,
+      "vol_quarterly": 0.78045721,
+      "vol_monthly": 0.53615887,
+      "vol_weekly": 0.32466784
     },
     {
       "symbol": "POL28321-USD",
       "name": "Polygon",
-      "price": 0.0557,
-      "close_d1": 0.056263,
-      "change_pts": -0.000563,
-      "change_pct": -0.01000657,
+      "price": 0.05561,
+      "close_d1": 0.055798,
+      "change_pts": -0.000188,
+      "change_pct": -0.00336931,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.056095
-        },
         {
           "date": "2026-12-22",
           "close": 0.05707
@@ -469,28 +436,28 @@
           "close": 0.056263
         },
         {
+          "date": "2026-12-27",
+          "close": 0.055798
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.0557
+          "close": 0.05561
         }
       ],
-      "vol_annual": 0.56890224,
-      "vol_semiannual": 0.58506049,
-      "vol_quarterly": 0.53424728,
-      "vol_monthly": 0.36134724,
-      "vol_weekly": 0.17900041
+      "vol_annual": 0.56817423,
+      "vol_semiannual": 0.57721792,
+      "vol_quarterly": 0.53095121,
+      "vol_monthly": 0.35616516,
+      "vol_weekly": 0.17237414
     },
     {
       "symbol": "STRK-USD",
       "name": "Starknet",
-      "price": 0.057143,
-      "close_d1": 0.060981,
-      "change_pts": -0.003838,
-      "change_pct": -0.06294189,
+      "price": 0.055207,
+      "close_d1": 0.058915,
+      "change_pts": -0.003708,
+      "change_pct": -0.06294182,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.048889
-        },
         {
           "date": "2026-12-22",
           "close": 0.056723
@@ -512,28 +479,28 @@
           "close": 0.060981
         },
         {
+          "date": "2026-12-27",
+          "close": 0.058915
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.057143
+          "close": 0.055207
         }
       ],
-      "vol_annual": 1.97520442,
-      "vol_semiannual": 1.85819382,
-      "vol_quarterly": 1.88080403,
-      "vol_monthly": 1.5335607,
-      "vol_weekly": 1.67660749
+      "vol_annual": 1.97297276,
+      "vol_semiannual": 1.85768017,
+      "vol_quarterly": 1.88158221,
+      "vol_monthly": 1.51140861,
+      "vol_weekly": 1.68091333
     },
     {
       "symbol": "ZK24091-USD",
       "name": "zkSync",
-      "price": 0.005966,
-      "close_d1": 0.006025,
-      "change_pts": -5.9e-05,
-      "change_pct": -0.00979257,
+      "price": 0.005876,
+      "close_d1": 0.006086,
+      "change_pts": -0.00021,
+      "change_pct": -0.03450538,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.005974
-        },
         {
           "date": "2026-12-22",
           "close": 0.006147
@@ -555,28 +522,28 @@
           "close": 0.006025
         },
         {
+          "date": "2026-12-27",
+          "close": 0.006086
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.005966
+          "close": 0.005876
         }
       ],
-      "vol_annual": 0.82656591,
-      "vol_semiannual": 1.00164178,
-      "vol_quarterly": 1.00356118,
-      "vol_monthly": 0.46631155,
-      "vol_weekly": 0.23508744
+      "vol_annual": 0.82595445,
+      "vol_semiannual": 1.00160255,
+      "vol_quarterly": 1.00453853,
+      "vol_monthly": 0.4373968,
+      "vol_weekly": 0.29835948
     },
     {
       "symbol": "LINK-USD",
       "name": "Chainlink",
-      "price": 7.647,
-      "close_d1": 7.81495,
-      "change_pts": -0.16795,
-      "change_pct": -0.02149088,
+      "price": 7.458,
+      "close_d1": 7.698755,
+      "change_pts": -0.240755,
+      "change_pct": -0.03127189,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 7.690449
-        },
         {
           "date": "2026-12-22",
           "close": 7.88287
@@ -598,28 +565,28 @@
           "close": 7.81495
         },
         {
+          "date": "2026-12-27",
+          "close": 7.698755
+        },
+        {
           "date": "2026-12-28",
-          "close": 7.649
+          "close": 7.458
         }
       ],
-      "vol_annual": 0.54698836,
-      "vol_semiannual": 0.58722875,
-      "vol_quarterly": 0.6042801,
-      "vol_monthly": 0.48064948,
-      "vol_weekly": 0.35096584
+      "vol_annual": 0.54670996,
+      "vol_semiannual": 0.58807371,
+      "vol_quarterly": 0.60589945,
+      "vol_monthly": 0.48695513,
+      "vol_weekly": 0.37063128
     },
     {
       "symbol": "USDT-USD",
       "name": "Tether",
-      "price": 0.99911,
-      "close_d1": 0.999159,
-      "change_pts": -4.9e-05,
-      "change_pct": -4.904e-05,
+      "price": 0.99894,
+      "close_d1": 0.999315,
+      "change_pts": -0.000375,
+      "change_pct": -0.00037529,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.998858
-        },
         {
           "date": "2026-12-22",
           "close": 0.99872
@@ -641,28 +608,28 @@
           "close": 0.999159
         },
         {
+          "date": "2026-12-27",
+          "close": 0.999315
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.99911
+          "close": 0.99894
         }
       ],
-      "vol_annual": 0.00431533,
-      "vol_semiannual": 0.00523812,
-      "vol_quarterly": 0.00674319,
-      "vol_monthly": 0.00577488,
-      "vol_weekly": 0.00423863
+      "vol_annual": 0.00432182,
+      "vol_semiannual": 0.0052689,
+      "vol_quarterly": 0.00675689,
+      "vol_monthly": 0.00585966,
+      "vol_weekly": 0.00540858
     },
     {
       "symbol": "USDC-USD",
       "name": "USD Coin",
-      "price": 0.99991,
-      "close_d1": 0.999859,
-      "change_pts": 5.1e-05,
-      "change_pct": 5.139e-05,
+      "price": 0.999751,
+      "close_d1": 0.999773,
+      "change_pts": -2.2e-05,
+      "change_pct": -2.188e-05,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.999785
-        },
         {
           "date": "2026-12-22",
           "close": 0.999769
@@ -684,28 +651,28 @@
           "close": 0.999859
         },
         {
+          "date": "2026-12-27",
+          "close": 0.999773
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.99991
+          "close": 0.999751
         }
       ],
-      "vol_annual": 0.00183795,
-      "vol_semiannual": 0.00178993,
-      "vol_quarterly": 0.00207066,
-      "vol_monthly": 0.00157267,
-      "vol_weekly": 0.00120319
+      "vol_annual": 0.00183656,
+      "vol_semiannual": 0.00179177,
+      "vol_quarterly": 0.00205896,
+      "vol_monthly": 0.00154924,
+      "vol_weekly": 0.00101244
     },
     {
       "symbol": "DAI-USD",
       "name": "Dai",
-      "price": 0.998985,
-      "close_d1": 0.999755,
-      "change_pts": -0.00077,
-      "change_pct": -0.00077058,
+      "price": 0.999788,
+      "close_d1": 0.999404,
+      "change_pts": 0.000384,
+      "change_pct": 0.00038462,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.999697
-        },
         {
           "date": "2026-12-22",
           "close": 0.99922
@@ -727,28 +694,28 @@
           "close": 0.999755
         },
         {
+          "date": "2026-12-27",
+          "close": 0.999404
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.998985
+          "close": 0.999788
         }
       ],
-      "vol_annual": 0.00470051,
-      "vol_semiannual": 0.0073108,
-      "vol_quarterly": 0.00783521,
-      "vol_monthly": 0.00614297,
-      "vol_weekly": 0.00734236
+      "vol_annual": 0.00467287,
+      "vol_semiannual": 0.00726249,
+      "vol_quarterly": 0.00775,
+      "vol_monthly": 0.00580162,
+      "vol_weekly": 0.00448845
     },
     {
       "symbol": "AAVE-USD",
       "name": "Aave",
-      "price": 94.209999,
-      "close_d1": 94.830925,
-      "change_pts": -0.620926,
-      "change_pct": -0.00654772,
+      "price": 91.360001,
+      "close_d1": 94.297447,
+      "change_pts": -2.937447,
+      "change_pct": -0.03115086,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 91.725403
-        },
         {
           "date": "2026-12-22",
           "close": 92.72068
@@ -770,28 +737,28 @@
           "close": 94.830925
         },
         {
+          "date": "2026-12-27",
+          "close": 94.297447
+        },
+        {
           "date": "2026-12-28",
-          "close": 94.230003
+          "close": 91.360001
         }
       ],
-      "vol_annual": 0.69188326,
-      "vol_semiannual": 0.67477244,
-      "vol_quarterly": 0.73116456,
-      "vol_monthly": 0.43390426,
-      "vol_weekly": 0.22181425
+      "vol_annual": 0.69142293,
+      "vol_semiannual": 0.66988944,
+      "vol_quarterly": 0.73297462,
+      "vol_monthly": 0.45116416,
+      "vol_weekly": 0.33525396
     },
     {
       "symbol": "UNI7083-USD",
       "name": "Uniswap",
-      "price": 4.5238,
-      "close_d1": 4.535025,
-      "change_pts": -0.011225,
-      "change_pct": -0.00247523,
+      "price": 4.4188,
+      "close_d1": 4.547432,
+      "change_pts": -0.128632,
+      "change_pct": -0.02828675,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 4.290309
-        },
         {
           "date": "2026-12-22",
           "close": 4.379981
@@ -813,28 +780,28 @@
           "close": 4.535025
         },
         {
+          "date": "2026-12-27",
+          "close": 4.547432
+        },
+        {
           "date": "2026-12-28",
-          "close": 4.5238
+          "close": 4.4188
         }
       ],
-      "vol_annual": 0.73838576,
-      "vol_semiannual": 0.89299777,
-      "vol_quarterly": 0.8469225,
-      "vol_monthly": 0.53405852,
-      "vol_weekly": 0.1951054
+      "vol_annual": 0.73779451,
+      "vol_semiannual": 0.89160762,
+      "vol_quarterly": 0.84473618,
+      "vol_monthly": 0.53639362,
+      "vol_weekly": 0.31192995
     },
     {
       "symbol": "MKR-USD",
       "name": "Maker",
-      "price": 1001.085693,
-      "close_d1": 994.91626,
-      "change_pts": 6.169434,
-      "change_pct": 0.00620096,
+      "price": 1020.362915,
+      "close_d1": 993.449341,
+      "change_pts": 26.913574,
+      "change_pct": 0.02709104,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 979.938354
-        },
         {
           "date": "2026-12-22",
           "close": 1013.235352
@@ -856,28 +823,28 @@
           "close": 994.91626
         },
         {
+          "date": "2026-12-27",
+          "close": 993.449341
+        },
+        {
           "date": "2026-12-28",
-          "close": 1001.085693
+          "close": 1020.362915
         }
       ],
-      "vol_annual": 0.95747586,
-      "vol_semiannual": 1.14393673,
-      "vol_quarterly": 1.39729681,
-      "vol_monthly": 0.65624198,
-      "vol_weekly": 0.28717576
+      "vol_annual": 0.95650956,
+      "vol_semiannual": 1.14444426,
+      "vol_quarterly": 1.39872459,
+      "vol_monthly": 0.66195569,
+      "vol_weekly": 0.35239675
     },
     {
       "symbol": "LDO-USD",
       "name": "Lido",
-      "price": 0.21507,
-      "close_d1": 0.217362,
-      "change_pts": -0.002292,
-      "change_pct": -0.01054465,
+      "price": 0.20968,
+      "close_d1": 0.21713,
+      "change_pts": -0.00745,
+      "change_pct": -0.03431124,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.203525
-        },
         {
           "date": "2026-12-22",
           "close": 0.203784
@@ -899,28 +866,28 @@
           "close": 0.217362
         },
         {
+          "date": "2026-12-27",
+          "close": 0.21713
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.21507
+          "close": 0.20968
         }
       ],
-      "vol_annual": 0.73358252,
-      "vol_semiannual": 0.79279194,
-      "vol_quarterly": 0.77595751,
-      "vol_monthly": 0.6000032,
-      "vol_weekly": 0.43432808
+      "vol_annual": 0.73307977,
+      "vol_semiannual": 0.78716464,
+      "vol_quarterly": 0.77613241,
+      "vol_monthly": 0.61186699,
+      "vol_weekly": 0.32213171
     },
     {
       "symbol": "PENDLE-USD",
       "name": "Pendle",
-      "price": 0.929,
-      "close_d1": 0.952856,
-      "change_pts": -0.023856,
-      "change_pct": -0.0250363,
+      "price": 0.9166,
+      "close_d1": 0.946312,
+      "change_pts": -0.029712,
+      "change_pct": -0.0313977,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.906944
-        },
         {
           "date": "2026-12-22",
           "close": 0.953362
@@ -942,28 +909,28 @@
           "close": 0.952856
         },
         {
+          "date": "2026-12-27",
+          "close": 0.946312
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.929
+          "close": 0.9166
         }
       ],
-      "vol_annual": 0.75101005,
-      "vol_semiannual": 0.72781725,
-      "vol_quarterly": 0.75475464,
-      "vol_monthly": 0.68937546,
-      "vol_weekly": 0.45397366
+      "vol_annual": 0.75021925,
+      "vol_semiannual": 0.72493234,
+      "vol_quarterly": 0.75534176,
+      "vol_monthly": 0.65783402,
+      "vol_weekly": 0.43478621
     },
     {
       "symbol": "ONDO-USD",
       "name": "Ondo",
-      "price": 0.15132,
-      "close_d1": 0.153755,
-      "change_pts": -0.002435,
-      "change_pct": -0.01583688,
+      "price": 0.14452,
+      "close_d1": 0.151438,
+      "change_pts": -0.006918,
+      "change_pct": -0.04568205,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.147763
-        },
         {
           "date": "2026-12-22",
           "close": 0.157296
@@ -985,28 +952,28 @@
           "close": 0.153755
         },
         {
+          "date": "2026-12-27",
+          "close": 0.151438
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.15132
+          "close": 0.14452
         }
       ],
-      "vol_annual": 0.78378342,
-      "vol_semiannual": 0.86841298,
-      "vol_quarterly": 0.89276986,
-      "vol_monthly": 1.11375535,
-      "vol_weekly": 0.46836027
+      "vol_annual": 0.78356235,
+      "vol_semiannual": 0.87017342,
+      "vol_quarterly": 0.89218512,
+      "vol_monthly": 1.11764414,
+      "vol_weekly": 0.40468678
     },
     {
       "symbol": "CFG-USD",
       "name": "Centrifuge",
-      "price": 0.0581,
-      "close_d1": 0.057717,
-      "change_pts": 0.000383,
-      "change_pct": 0.00663584,
+      "price": 0.0572,
+      "close_d1": 0.06105,
+      "change_pts": -0.00385,
+      "change_pct": -0.06306309,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.054753
-        },
         {
           "date": "2026-12-22",
           "close": 0.054102
@@ -1028,28 +995,28 @@
           "close": 0.057717
         },
         {
+          "date": "2026-12-27",
+          "close": 0.06105
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.0581
+          "close": 0.0572
         }
       ],
-      "vol_annual": 1.08806335,
-      "vol_semiannual": 0.98932712,
-      "vol_quarterly": 1.15751814,
-      "vol_monthly": 1.14738971,
-      "vol_weekly": 0.5658251
+      "vol_annual": 1.08882016,
+      "vol_semiannual": 0.99445942,
+      "vol_quarterly": 1.16942851,
+      "vol_monthly": 1.17997341,
+      "vol_weekly": 0.87852244
     },
     {
       "symbol": "OM-USD",
       "name": "Mantra",
-      "price": 0.001926,
-      "close_d1": 0.009713,
-      "change_pts": -0.007787,
-      "change_pct": -0.80173424,
+      "price": 0.00227,
+      "close_d1": 0.001926,
+      "change_pts": 0.000344,
+      "change_pct": 0.17840473,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.001498
-        },
         {
           "date": "2026-12-22",
           "close": 0.001408
@@ -1071,28 +1038,28 @@
           "close": 0.009713
         },
         {
-          "date": "2026-12-28",
+          "date": "2026-12-27",
           "close": 0.001926
+        },
+        {
+          "date": "2026-12-28",
+          "close": 0.00227
         }
       ],
-      "vol_annual": 14.57083575,
-      "vol_semiannual": 22.09737935,
-      "vol_quarterly": 22.97175018,
-      "vol_monthly": 17.55950643,
-      "vol_weekly": 19.29510962
+      "vol_annual": 14.55316241,
+      "vol_semiannual": 22.09849617,
+      "vol_quarterly": 21.78489306,
+      "vol_monthly": 17.55469316,
+      "vol_weekly": 19.16367845
     },
     {
       "symbol": "ATOM-USD",
       "name": "Cosmos",
-      "price": 0.9176,
-      "close_d1": 0.939198,
-      "change_pts": -0.021598,
-      "change_pct": -0.02299626,
+      "price": 0.9021,
+      "close_d1": 0.919574,
+      "change_pts": -0.017474,
+      "change_pct": -0.01900227,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.899308
-        },
         {
           "date": "2026-12-22",
           "close": 0.96566
@@ -1114,28 +1081,28 @@
           "close": 0.939198
         },
         {
+          "date": "2026-12-27",
+          "close": 0.919574
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.9176
+          "close": 0.9023
         }
       ],
-      "vol_annual": 0.55378854,
-      "vol_semiannual": 0.66661478,
-      "vol_quarterly": 0.64500606,
-      "vol_monthly": 0.42671067,
-      "vol_weekly": 0.22008566
+      "vol_annual": 0.55319847,
+      "vol_semiannual": 0.66304085,
+      "vol_quarterly": 0.64503393,
+      "vol_monthly": 0.42798752,
+      "vol_weekly": 0.22170456
     },
     {
       "symbol": "FIL-USD",
       "name": "Filecoin",
-      "price": 0.4266,
-      "close_d1": 0.438757,
-      "change_pts": -0.012157,
-      "change_pct": -0.0277078,
+      "price": 0.4162,
+      "close_d1": 0.428289,
+      "change_pts": -0.012089,
+      "change_pct": -0.02822623,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.44837
-        },
         {
           "date": "2026-12-22",
           "close": 0.458798
@@ -1157,28 +1124,28 @@
           "close": 0.438757
         },
         {
+          "date": "2026-12-27",
+          "close": 0.428289
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.4266
+          "close": 0.4162
         }
       ],
-      "vol_annual": 0.73910422,
-      "vol_semiannual": 0.85500505,
-      "vol_quarterly": 0.78460399,
-      "vol_monthly": 0.61457774,
-      "vol_weekly": 0.24465461
+      "vol_annual": 0.73837091,
+      "vol_semiannual": 0.85485404,
+      "vol_quarterly": 0.78499552,
+      "vol_monthly": 0.61225447,
+      "vol_weekly": 0.23075353
     },
     {
       "symbol": "AR-USD",
       "name": "Arweave",
-      "price": 2.028901,
-      "close_d1": 2.02618,
-      "change_pts": 0.002721,
-      "change_pct": 0.00134307,
+      "price": 1.993565,
+      "close_d1": 2.034705,
+      "change_pts": -0.04114,
+      "change_pct": -0.02021925,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 2.008747
-        },
         {
           "date": "2026-12-22",
           "close": 2.072719
@@ -1200,28 +1167,28 @@
           "close": 2.02618
         },
         {
+          "date": "2026-12-27",
+          "close": 2.034705
+        },
+        {
           "date": "2026-12-28",
-          "close": 2.028901
+          "close": 1.993565
         }
       ],
-      "vol_annual": 0.80438263,
-      "vol_semiannual": 0.9323904,
-      "vol_quarterly": 0.7421936,
-      "vol_monthly": 0.57191743,
-      "vol_weekly": 0.44066326
+      "vol_annual": 0.80351855,
+      "vol_semiannual": 0.93036939,
+      "vol_quarterly": 0.74225323,
+      "vol_monthly": 0.57723425,
+      "vol_weekly": 0.41959912
     },
     {
       "symbol": "RENDER-USD",
       "name": "Render (RENDER)",
-      "price": 0.9971,
-      "close_d1": 1.015859,
-      "change_pts": -0.018759,
-      "change_pct": -0.01846616,
+      "price": 0.982,
+      "close_d1": 1.00845,
+      "change_pts": -0.02645,
+      "change_pct": -0.02622841,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 1.007855
-        },
         {
           "date": "2026-12-22",
           "close": 1.033504
@@ -1243,28 +1210,28 @@
           "close": 1.015859
         },
         {
+          "date": "2026-12-27",
+          "close": 1.00845
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.9971
+          "close": 0.982
         }
       ],
-      "vol_annual": 0.70114943,
-      "vol_semiannual": 0.67882609,
-      "vol_quarterly": 0.71755641,
-      "vol_monthly": 0.53341505,
-      "vol_weekly": 0.35741242
+      "vol_annual": 0.70043423,
+      "vol_semiannual": 0.67887997,
+      "vol_quarterly": 0.71812432,
+      "vol_monthly": 0.531332,
+      "vol_weekly": 0.37450749
     },
     {
       "symbol": "FET-USD",
       "name": "Fetch.ai",
-      "price": 0.07648,
-      "close_d1": 0.079158,
-      "change_pts": -0.002678,
-      "change_pct": -0.03383106,
+      "price": 0.07507,
+      "close_d1": 0.077459,
+      "change_pts": -0.002389,
+      "change_pct": -0.03084211,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.078993
-        },
         {
           "date": "2026-12-22",
           "close": 0.082017
@@ -1286,28 +1253,28 @@
           "close": 0.079158
         },
         {
+          "date": "2026-12-27",
+          "close": 0.077459
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.07648
+          "close": 0.07507
         }
       ],
-      "vol_annual": 0.80339776,
-      "vol_semiannual": 0.85903166,
-      "vol_quarterly": 0.82528792,
-      "vol_monthly": 0.66753462,
-      "vol_weekly": 0.31369419
+      "vol_annual": 0.80244986,
+      "vol_semiannual": 0.85635255,
+      "vol_quarterly": 0.8248149,
+      "vol_monthly": 0.6623586,
+      "vol_weekly": 0.3049222
     },
     {
       "symbol": "TAO22974-USD",
       "name": "Bittensor",
-      "price": 180.419998,
-      "close_d1": 185.458755,
-      "change_pts": -5.038757,
-      "change_pct": -0.02716915,
+      "price": 176.220001,
+      "close_d1": 181.690613,
+      "change_pts": -5.470612,
+      "change_pct": -0.03010949,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 166.687149
-        },
         {
           "date": "2026-12-22",
           "close": 167.652939
@@ -1329,28 +1296,28 @@
           "close": 185.458755
         },
         {
+          "date": "2026-12-27",
+          "close": 181.690613
+        },
+        {
           "date": "2026-12-28",
-          "close": 180.419998
+          "close": 176.220001
         }
       ],
-      "vol_annual": 0.7292151,
-      "vol_semiannual": 0.74666318,
-      "vol_quarterly": 0.74782449,
-      "vol_monthly": 0.55058841,
-      "vol_weekly": 0.56239939
+      "vol_annual": 0.72853335,
+      "vol_semiannual": 0.74712499,
+      "vol_quarterly": 0.74882619,
+      "vol_monthly": 0.55507979,
+      "vol_weekly": 0.62789264
     },
     {
       "symbol": "DOGE-USD",
       "name": "Dogecoin",
-      "price": 0.04775,
-      "close_d1": 0.048841,
-      "change_pts": -0.001091,
-      "change_pct": -0.02233778,
+      "price": 0.04696,
+      "close_d1": 0.048006,
+      "change_pts": -0.001046,
+      "change_pct": -0.02178898,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 0.047733
-        },
         {
           "date": "2026-12-22",
           "close": 0.051135
@@ -1372,15 +1339,19 @@
           "close": 0.048841
         },
         {
+          "date": "2026-12-27",
+          "close": 0.048006
+        },
+        {
           "date": "2026-12-28",
-          "close": 0.04775
+          "close": 0.04696
         }
       ],
-      "vol_annual": 0.55803566,
-      "vol_semiannual": 0.59952374,
-      "vol_quarterly": 0.65524118,
-      "vol_monthly": 0.50957466,
-      "vol_weekly": 0.28643627
+      "vol_annual": 0.5574383,
+      "vol_semiannual": 0.59789679,
+      "vol_quarterly": 0.65450919,
+      "vol_monthly": 0.51171703,
+      "vol_weekly": 0.26151329
     },
     {
       "symbol": "SHIB-USD",
@@ -1388,12 +1359,8 @@
       "price": 3e-06,
       "close_d1": 3e-06,
       "change_pts": 0.0,
-      "change_pct": 0.02999998,
+      "change_pct": 0.01666664,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 3e-06
-        },
         {
           "date": "2026-12-22",
           "close": 3e-06
@@ -1415,15 +1382,19 @@
           "close": 3e-06
         },
         {
+          "date": "2026-12-27",
+          "close": 3e-06
+        },
+        {
           "date": "2026-12-28",
           "close": 3e-06
         }
       ],
-      "vol_annual": 0.93234871,
-      "vol_semiannual": 0.85501116,
-      "vol_quarterly": 0.72620658,
-      "vol_monthly": 0.10239464,
-      "vol_weekly": 0.20984657
+      "vol_annual": 0.93095316,
+      "vol_semiannual": 0.81606103,
+      "vol_quarterly": 0.72395799,
+      "vol_monthly": 0.0572591,
+      "vol_weekly": 0.11734623
     },
     {
       "symbol": "PEPE24478-USD",
@@ -1431,12 +1402,8 @@
       "price": 4e-06,
       "close_d1": 4e-06,
       "change_pts": -0.0,
-      "change_pct": -0.06750003,
+      "change_pct": -0.07249997,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 4e-06
-        },
         {
           "date": "2026-12-22",
           "close": 4e-06
@@ -1458,15 +1425,19 @@
           "close": 4e-06
         },
         {
+          "date": "2026-12-27",
+          "close": 4e-06
+        },
+        {
           "date": "2026-12-28",
           "close": 4e-06
         }
       ],
-      "vol_annual": 1.57820718,
-      "vol_semiannual": 1.77445072,
-      "vol_quarterly": 1.76504145,
-      "vol_monthly": 1.46430356,
-      "vol_weekly": 0.49614248
+      "vol_annual": 1.5763785,
+      "vol_semiannual": 1.77489044,
+      "vol_quarterly": 1.76592547,
+      "vol_monthly": 1.46749762,
+      "vol_weekly": 0.53431042
     }
   ]
 }
