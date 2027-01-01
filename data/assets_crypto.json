@@ -1,0 +1,384 @@
+{
+  "assets": [
+    {
+      "id": "btc",
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "displaySymbol": "BTC",
+      "sector": "l1",
+      "sectorOrder": 1,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "eth",
+      "symbol": "ETH-USD",
+      "name": "Ethereum",
+      "displaySymbol": "ETH",
+      "sector": "l1",
+      "sectorOrder": 1,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "bnb",
+      "symbol": "BNB-USD",
+      "name": "BNB Chain",
+      "displaySymbol": "BNB",
+      "sector": "l1",
+      "sectorOrder": 1,
+      "order": 3,
+      "decimals": 2
+    },
+    {
+      "id": "sol",
+      "symbol": "SOL-USD",
+      "name": "Solana",
+      "displaySymbol": "SOL",
+      "sector": "l1",
+      "sectorOrder": 1,
+      "order": 4,
+      "decimals": 2
+    },
+    {
+      "id": "avax",
+      "symbol": "AVAX-USD",
+      "name": "Avalanche",
+      "displaySymbol": "AVAX",
+      "sector": "l1",
+      "sectorOrder": 1,
+      "order": 5,
+      "decimals": 2
+    },
+    {
+      "id": "trx",
+      "symbol": "TRX-USD",
+      "name": "Tron",
+      "displaySymbol": "TRX",
+      "sector": "l1",
+      "sectorOrder": 1,
+      "order": 6,
+      "decimals": 2
+    },
+    {
+      "id": "ada",
+      "symbol": "ADA-USD",
+      "name": "Cardano",
+      "displaySymbol": "ADA",
+      "sector": "l1",
+      "sectorOrder": 1,
+      "order": 7,
+      "decimals": 2
+    },
+    {
+      "id": "dot",
+      "symbol": "DOT-USD",
+      "name": "Polkadot",
+      "displaySymbol": "DOT",
+      "sector": "l1",
+      "sectorOrder": 1,
+      "order": 8,
+      "decimals": 2
+    },
+    {
+      "id": "arb",
+      "symbol": "ARB11841-USD",
+      "name": "Arbitrum",
+      "displaySymbol": "ARB",
+      "sector": "l2",
+      "sectorOrder": 2,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "op",
+      "symbol": "OP-USD",
+      "name": "Optimism",
+      "displaySymbol": "OP",
+      "sector": "l2",
+      "sectorOrder": 2,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "matic",
+      "symbol": "POL28321-USD",
+      "name": "Polygon (POL/MATIC)",
+      "displaySymbol": "POL/MATIC",
+      "sector": "l2",
+      "sectorOrder": 2,
+      "order": 3,
+      "decimals": 2
+    },
+    {
+      "id": "strk",
+      "symbol": "STRK-USD",
+      "name": "Starknet",
+      "displaySymbol": "STRK",
+      "sector": "l2",
+      "sectorOrder": 2,
+      "order": 4,
+      "decimals": 2
+    },
+    {
+      "id": "zk",
+      "symbol": "ZK24091-USD",
+      "name": "zkSync",
+      "displaySymbol": "ZK",
+      "sector": "l2",
+      "sectorOrder": 2,
+      "order": 5,
+      "decimals": 4
+    },
+    {
+      "id": "link-oracle",
+      "symbol": "LINK-USD",
+      "name": "Chainlink",
+      "displaySymbol": "LINK",
+      "sector": "oracles",
+      "sectorOrder": 3,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "usdt",
+      "symbol": "USDT-USD",
+      "name": "USDT (Tether)",
+      "displaySymbol": "USDT",
+      "sector": "stablecoins",
+      "sectorOrder": 4,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "usdc",
+      "symbol": "USDC-USD",
+      "name": "USDC",
+      "displaySymbol": "USDC",
+      "sector": "stablecoins",
+      "sectorOrder": 4,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "dai",
+      "symbol": "DAI-USD",
+      "name": "DAI (Maker)",
+      "displaySymbol": "DAI",
+      "sector": "stablecoins",
+      "sectorOrder": 4,
+      "order": 3,
+      "decimals": 2
+    },
+    {
+      "id": "aave",
+      "symbol": "AAVE-USD",
+      "name": "Aave",
+      "displaySymbol": "AAVE",
+      "sector": "defi",
+      "sectorOrder": 5,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "uni",
+      "symbol": "UNI7083-USD",
+      "name": "Uniswap",
+      "displaySymbol": "UNI",
+      "sector": "defi",
+      "sectorOrder": 5,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "mkr-defi",
+      "symbol": "MKR-USD",
+      "name": "Maker (MKR / DAI)",
+      "displaySymbol": "MKR",
+      "sector": "defi",
+      "sectorOrder": 5,
+      "order": 3,
+      "decimals": 2
+    },
+    {
+      "id": "ldo",
+      "symbol": "LDO-USD",
+      "name": "Lido",
+      "displaySymbol": "LDO",
+      "sector": "defi",
+      "sectorOrder": 5,
+      "order": 4,
+      "decimals": 2
+    },
+    {
+      "id": "pendle",
+      "symbol": "PENDLE-USD",
+      "name": "Pendle",
+      "displaySymbol": "PENDLE",
+      "sector": "defi",
+      "sectorOrder": 5,
+      "order": 5,
+      "decimals": 2
+    },
+    {
+      "id": "link-rwa",
+      "symbol": "LINK-USD",
+      "name": "Chainlink",
+      "displaySymbol": "LINK",
+      "sector": "rwa",
+      "sectorOrder": 6,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "ondo",
+      "symbol": "ONDO-USD",
+      "name": "Ondo",
+      "displaySymbol": "ONDO",
+      "sector": "rwa",
+      "sectorOrder": 6,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "mkr-rwa",
+      "symbol": "MKR-USD",
+      "name": "Maker",
+      "displaySymbol": "MKR",
+      "sector": "rwa",
+      "sectorOrder": 6,
+      "order": 3,
+      "decimals": 2
+    },
+    {
+      "id": "avax-rwa",
+      "symbol": "AVAX-USD",
+      "name": "Avalanche",
+      "displaySymbol": "AVAX",
+      "sector": "rwa",
+      "sectorOrder": 6,
+      "order": 4,
+      "decimals": 2
+    },
+    {
+      "id": "cfg",
+      "symbol": "CFG-USD",
+      "name": "Centrifuge",
+      "displaySymbol": "CFG",
+      "sector": "rwa",
+      "sectorOrder": 6,
+      "order": 5,
+      "decimals": 4
+    },
+    {
+      "id": "om",
+      "symbol": "OM-USD",
+      "name": "Mantra",
+      "displaySymbol": "OM",
+      "sector": "rwa",
+      "sectorOrder": 6,
+      "order": 6,
+      "decimals": 4
+    },
+    {
+      "id": "atom",
+      "symbol": "ATOM-USD",
+      "name": "Cosmos",
+      "displaySymbol": "ATOM",
+      "sector": "infra",
+      "sectorOrder": 7,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "dot-infra",
+      "symbol": "DOT-USD",
+      "name": "Polkadot",
+      "displaySymbol": "DOT",
+      "sector": "infra",
+      "sectorOrder": 7,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "fil",
+      "symbol": "FIL-USD",
+      "name": "Filecoin",
+      "displaySymbol": "FIL",
+      "sector": "infra",
+      "sectorOrder": 7,
+      "order": 3,
+      "decimals": 2
+    },
+    {
+      "id": "ar",
+      "symbol": "AR-USD",
+      "name": "Arweave",
+      "displaySymbol": "AR",
+      "sector": "infra",
+      "sectorOrder": 7,
+      "order": 4,
+      "decimals": 2
+    },
+    {
+      "id": "rndr",
+      "symbol": "RENDER-USD",
+      "name": "Render",
+      "displaySymbol": "RNDR",
+      "sector": "ai-crypto",
+      "sectorOrder": 8,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "fet",
+      "symbol": "FET-USD",
+      "name": "Fetch.ai",
+      "displaySymbol": "FET",
+      "sector": "ai-crypto",
+      "sectorOrder": 8,
+      "order": 2,
+      "decimals": 4
+    },
+    {
+      "id": "tao",
+      "symbol": "TAO22974-USD",
+      "name": "Bittensor",
+      "displaySymbol": "TAO",
+      "sector": "ai-crypto",
+      "sectorOrder": 8,
+      "order": 3,
+      "decimals": 2
+    },
+    {
+      "id": "doge",
+      "symbol": "DOGE-USD",
+      "name": "Dogecoin",
+      "displaySymbol": "DOGE",
+      "sector": "meme",
+      "sectorOrder": 9,
+      "order": 1,
+      "decimals": 4
+    },
+    {
+      "id": "shib",
+      "symbol": "SHIB-USD",
+      "name": "Shiba Inu",
+      "displaySymbol": "SHIB",
+      "sector": "meme",
+      "sectorOrder": 9,
+      "order": 2,
+      "decimals": 6
+    },
+    {
+      "id": "pepe",
+      "symbol": "PEPE24478-USD",
+      "name": "Pepe",
+      "displaySymbol": "PEPE",
+      "sector": "meme",
+      "sectorOrder": 9,
+      "order": 3,
+      "decimals": 6
+    }
+  ]
+}
